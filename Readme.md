@@ -2,7 +2,10 @@ Creeper SK Editor (CSE) is a skript code editor under development
 
 Requirements:
 - Wordpress website.
-- 0.50MB Size.
+- Website Storage: 0.50MB Size.
+- WordPress 5.8+
+- PHP 7.4+
+- Modern browser
 
 Instalation Guide (short):
 - Add the php plugin into your wordpress website
